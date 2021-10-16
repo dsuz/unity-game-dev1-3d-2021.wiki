@@ -4,7 +4,7 @@
 
 ## 第3ターム
 - [[3rd-term-1st-week]] - 2D/3D の違い, 基本的な 3D での操作方法, キャラクターを動かす, カメラを動かす
-- [[3rd-term-2nd-week]] - 
+- [[3rd-term-2nd-week]] - マテリアル、シェーダー、テクスチャ、ProBuilder による簡易モデリング、Raycast による当たり判定
 - [[3rd-term-3rd-week]] - 
 - [[3rd-term-4th-week]] - 
 - [[3rd-term-5th-week]] - 
