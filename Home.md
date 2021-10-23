@@ -5,8 +5,8 @@
 ## 第3ターム
 - [[3rd-term-1st-week]] - 2D/3D の違い, 基本的な 3D での操作方法, キャラクターを動かす, カメラを動かす
 - [[3rd-term-2nd-week]] - マテリアル、シェーダー、テクスチャ、ProBuilder による簡易モデリング、Raycast による当たり判定
-- [[3rd-term-3rd-week]] - アニメーションとキャラクター アニメーション
-- [[3rd-term-4th-week]] - IK
+- [3rd-term-3rd-week](http://bboydaisuke.wp.xdomain.jp/2021/10/14/animation/) - アニメーションとキャラクター アニメーション
+- [3rd-term-4th-week](http://bboydaisuke.wp.xdomain.jp/2021/10/21/ik/) - IK
 - [[3rd-term-5th-week]] - 
 - [[3rd-term-6th-week]] - 
 - [[3rd-term-7th-week]] - 
