@@ -7,8 +7,8 @@
 - [[3rd-term-2nd-week]] - マテリアル、シェーダー、テクスチャ、ProBuilder による簡易モデリング、Raycast による当たり判定
 - [3rd-term-3rd-week](http://bboydaisuke.wp.xdomain.jp/2021/10/14/animation/) - アニメーションとキャラクター アニメーション
 - [3rd-term-4th-week](http://bboydaisuke.wp.xdomain.jp/2021/10/21/ik/) - IK
-- [[3rd-term-5th-week]] - 
-- [[3rd-term-6th-week]] - 
+- [[3rd-term-5th-week]] - ナビメッシュ
+- [[3rd-term-6th-week]] - 近接攻撃の作り方
 - [[3rd-term-7th-week]] - 
 
 # 参考資料
