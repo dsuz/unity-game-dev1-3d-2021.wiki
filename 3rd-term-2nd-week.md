@@ -11,7 +11,7 @@
      - テンプレートは 3D を選ぶ
      - プロジェクト名は適切な名前を付けること
      - 適切な名前が思いつかない時は gamedev1-3d にするとよいでしょう
-2. 以下
+2. 以下をインポートします
    1. [Five Seamless Tileable Ground Textures](https://assetstore.unity.com/packages/2d/textures-materials/floors/five-seamless-tileable-ground-textures-57060) アセット
    2. [Pack Gesta Furniture #1](https://assetstore.unity.com/packages/3d/props/furniture/pack-gesta-furniture-1-28237) アセット
    3. [Free HDR Sky](https://assetstore.unity.com/packages/2d/textures-materials/sky/free-hdr-sky-61217) アセット
