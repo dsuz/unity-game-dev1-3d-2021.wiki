@@ -9,7 +9,7 @@
 - [[3rd-term-4th-week]] - IK
 - [[3rd-term-5th-week]] - 近接攻撃の作り方
 - [[3rd-term-6th-week]] - ナビメッシュ
-- [[3rd-term-7th-week]] - 
+- [[3rd-term-7th-week]] - オブジェクト（キャラクター）を動かす方法いろいろ
 
 # 参考資料
 - [昨年度の内容](https://github.com/dsuz/unity-game-dev1-second-half-2020/wiki)
