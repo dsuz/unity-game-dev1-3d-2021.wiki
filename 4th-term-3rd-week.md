@@ -90,7 +90,7 @@ Bolt Setup Wizard を起動し、Type Options に Visual Scripting Test コン�
 #### Visual Scripting の場合
 Project Settings から Visual Scripting の設定 Type Options に Visual Scripting Test コンポーネントを追加し、"Regenerate Nodes" ボタンをクリックする。該当のスクリプトに外部から呼び出せるプロパティやメソッドを追加する度にこの操作が必要です。
 
-## Visual Scripting Test が Visual Script から使えるようになったら
+### Visual Scripting Test が Visual Script から使えるようになったら
 Type Options の設定を Generate/Regenerate したら、直前の画像のようにグラフを設定し、実行して挙動を確かめましょう。
 
 ## その他
