@@ -79,7 +79,7 @@ Visual Scripting を使うと、ノードを繋ぐことで処理を書いたり
 
 [GameDev1-4-3.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2021/raw/master/UnityPackages/GameDev1-4-3.unitypackage) をダウンロードしてインポートし、VisualScriptingTest コンポーネントを Cube にアタッチします。
 
-⑤ のステート（下の State）を以下のように設定したいのですが、このままでは VisualScriptingTest コンポーネントがグラフで設定できないので、Visual Scripting で扱えるコンポーネントとして設定します。
+⑤ のステート（下の State）を以下のように設定すれば、プレイヤーが近づくと Cube はプレイヤーを追いかけます。しかし、このままでは VisualScriptingTest コンポーネントがグラフで設定できないので、Visual Scripting で扱えるコンポーネントとして設定します。
 
 ![](https://user-images.githubusercontent.com/4126881/149664378-7ce47b2e-95aa-4c29-a126-d4878746617e.png)
 
@@ -89,6 +89,9 @@ Bolt Setup Wizard を起動し、Type Options に Visual Scripting Test コン�
 
 #### Visual Scripting の場合
 Project Settings から Visual Scripting の設定 Type Options に Visual Scripting Test コンポーネントを追加し、"Regenerate Nodes" ボタンをクリックする。該当のスクリプトに外部から呼び出せるプロパティやメソッドを追加する度にこの操作が必要です。
+
+## Visual Scripting Test が Visual Script から使えるようになったら
+Type Options の設定を Generate/Regenerate したら、直前の画像のようにグラフを設定し、実行して挙動を確かめましょう。
 
 ## その他
 Visual Scripting Test コンポーネントには DistanceFromPlayer() メソッドがある。これは「自分とプレイヤーの距離」を返す。
