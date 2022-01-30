@@ -16,8 +16,8 @@
 - [4th-term-2nd-week](http://bboydaisuke.wp.xdomain.jp/post-processing/) - Post Processing
 - [[4th-term-3rd-week]] - Visual Scripting
 - [4th-term-4th-week](http://bboydaisuke.wp.xdomain.jp/post-363/) - Audio Mixer
-- [[4th-term-5th-week]] - 
-- [[4th-term-6th-week]] - 
+- [[4th-term-5th-week]] - OpenUPM, アニメーション
+- [[4th-term-6th-week]] - 審査会に向けて
 
 # 参考資料
 - [昨年度の内容](https://github.com/dsuz/unity-game-dev1-second-half-2020/wiki)
