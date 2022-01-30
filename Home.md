@@ -16,7 +16,7 @@
 - [4th-term-2nd-week](http://bboydaisuke.wp.xdomain.jp/post-processing/) - Post Processing
 - [[4th-term-3rd-week]] - Visual Scripting
 - [4th-term-4th-week](http://bboydaisuke.wp.xdomain.jp/post-363/) - Audio Mixer
-- [[4th-term-5th-week]] - OpenUPM, アニメーション
+- [[4th-term-5th-week]] - OpenUPM, アニメーション レイヤー, アバターマスク, ブレンドツリー
 - [[4th-term-6th-week]] - 審査会に向けて
 
 # 参考資料
